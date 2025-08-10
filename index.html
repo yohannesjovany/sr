@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portfolio - Your Name</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <i class="fas fa-code"></i>
+        <span>Your Name</span>
+      </div>
+      <nav>
+        <a href="#about"><i class="fas fa-user"></i> About</a>
+        <a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a>
+        <a href="#services"><i class="fas fa-cogs"></i> Services</a>
+        <a href="#quiz"><i class="fas fa-pencil-alt"></i> Quiz</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Hello — I'm <span>Your Name</span></h1>
+        <p>
+          I build small web projects and love learning new things. Below are a
+          few examples of my work. <em>Feel free to explore.</em>
+        </p>
+
+        <p class="highlight">
+          I enjoy coding, design, and solving problems. I am currently learning
+          HTML, CSS, and JavaScript.
+          <strong>I care about clean and simple design.</strong>
+        </p>
+      </div>
+
+      <div class="avatar">
+        <div class="avatar-content">
+          <div>
+            <i class="fas fa-camera fa-2x"></i>
+            <p>Your Photo Here</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div
+        class="relative-box"
+        style="
+          padding: 20px;
+          border-radius: 12px;
+          margin-top: 20px;
+          position: relative;
+        "
+      >
+        <span
+          class="absolute-note"
+          style="
+            position: absolute;
+            right: 15px;
+            top: 15px;
+            background: var(--primary);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+          "
+        >
+          <i class="fas fa-lightbulb"></i> Position Example
+        </span>
+        <p>
+          This box demonstrates <i>position: relative</i> and
+          <i>position: absolute</i> concepts. The note in the top-right corner
+          is positioned absolutely within this relatively positioned container.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <strong><i class="fas fa-laptop-code"></i> Project One</strong>
+          <p>
+            Simple website created with HTML & CSS. Shows use of grid and
+            responsive layout.
+          </p>
+          <div class="tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Responsive</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <strong><i class="fas fa-calculator"></i> Project Two</strong>
+          <p>
+            A small calculator app (JavaScript) that we built in class. Try
+            adding styles.
+          </p>
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">CSS</span>
+            <span class="tag">App</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <strong><i class="fas fa-palette"></i> Project Three</strong>
+          <p>Portfolio template — update colors and layout to make it yours.</p>
+          <div class="tags">
+            <span class="tag">Portfolio</span>
+            <span class="tag">Design</span>
+            <span class="tag">Customization</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>My Services</h2>
+      <div class="services">
+        <article class="service">
+          <strong><i class="fas fa-paint-brush"></i> Web Design</strong>
+          <p>
+            Creating clean and responsive websites for personal or business use.
+          </p>
+        </article>
+
+        <article class="service">
+          <strong><i class="fas fa-drafting-compass"></i> Logo Creation</strong>
+          <p>
+            Designing simple and modern logos for brands or school projects.
+          </p>
+        </article>
+
+        <article class="service">
+          <strong><i class="fas fa-chalkboard-teacher"></i> Tutoring</strong>
+          <p>Helping beginners understand HTML, CSS, and basic JavaScript.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="quiz">
+      <div class="quiz-container">
+        <div class="quiz-header">
+          <h3><i class="fas fa-graduation-cap"></i> Student Quiz Tasks</h3>
+          <div class="btn"><i class="fas fa-play"></i> Start Quiz</div>
+        </div>
+
+        <div class="quiz-content">
+          <p>
+            Complete the following tasks to practice your web development
+            skills. Each task has a hint to help you get started.
+          </p>
+
+          <div class="task">
+            <h4><i class="fas fa-tasks"></i> Task 1: Add a New Service</h4>
+            <p>
+              Add a fourth service card with the title "Content Writing" and
+              description "Creating engaging content for websites and blogs."
+            </p>
+            <div class="hint">
+              <strong>Hint:</strong> Copy an existing
+              <span class="code">.service</span> element and update its content.
+            </div>
+          </div>
+
+          <div class="task">
+            <h4>
+              <i class="fas fa-paint-roller"></i> Task 2: Change Service
+              Backgrounds
+            </h4>
+            <p>
+              Modify the background color of service cards to a light blue
+              (#e6f0ff).
+            </p>
+            <div class="hint">
+              <strong>Hint:</strong> Update the
+              <span class="code">.service</span> background-color in CSS.
+            </div>
+          </div>
+          <div class="task">
+            <h4>
+              <i class="fas fa-th-large"></i> Task 4: Change Services to Flexbox
+            </h4>
+            <p>
+              Modify the services section to use flexbox instead of grid layout.
+            </p>
+            <div class="hint">
+              <strong>Hint:</strong> Change
+              <span class="code">display: grid</span> to
+              <span class="code">display: flex</span> and add
+              <span class="code">flex-wrap: wrap</span>.
+            </div>
+          </div>
+
+          <div class="task">
+            <h4>
+              <i class="fas fa-user-plus"></i> Task 5: Add a Hobby Section
+            </h4>
+            <p>
+              Create a new section below "About Me" to list your hobbies with
+              icons.
+            </p>
+            <div class="hint">
+              <strong>Hint:</strong> Create a new
+              <span class="code">section</span> element with an
+              <span class="code">h2</span> heading and a list of hobbies.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <div class="contact-container">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>email@example.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <p>+251......</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+              <h4>Location</h4>
+              <p>your address</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Enter your name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+              id="message"
+              rows="5"
+              placeholder="Type your message here"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> Your Name. All rights reserved.</div>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </footer>
+  </body>
+</html>
